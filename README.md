@@ -1,28 +1,26 @@
 # Hi, I'm Eli
 
-I'm a IT student who enjoys learning by building things and investigating how attacks show up in real telemetry.
-Most of my work here focuses on blue-team security: homelabs, detection engineering, digital forensics, network analysis, and the occasional automation script. I'm still learning, feedback or Invitations are always welcome.
-
+IT student and blue-team researcher. I learn by building things and by investigating how attacks show up in real telemetry.
+My work covers detection engineering, DFIR, network analysis and ML for defenders. Every project ships with tests, write-ups and its blind spots documented.
+Write-ups live on [The Guarded Kernel](https://theguardedkernel.be). Feedback and collaboration are always welcome.
 
 ## Projects
 
-| Project | Description |
+| Project | What it is |
 |---|---|
-| [PentaSOC](https://github.com/ElidioColonnaPXL/PentaSOC) | Raspberry Pi-based blue-team homelab for SIEM, network monitoring, detection validation, and incident-response practice. |
-| [DetectionFoundry](https://github.com/ElidioColonnaPXL/DetectionFoundry) | Behaviour-driven Sigma, YARA, KQL, SPL, and network detections with ATT&CK mapping, testing, and tuning. |
-| [IncidentDossier](https://github.com/ElidioColonnaPXL/IncidentDossier) | Evidence-led DFIR case studies featuring timelines, technical findings, IOCs, and response recommendations. |
-| [infosec-wiki](https://github.com/ElidioColonnaPXL/infosec-wiki) | Obsidian-compatible cybersecurity knowledge base covering SOC operations, DFIR, detection, and network security. |
+| [DetectionFoundry](https://github.com/ElidioColonnaPXL/DetectionFoundry) | Detection-as-code library: one Sigma rule per detection, converted to Splunk, Sentinel and Elastic, plus Wazuh and YARA. CI proves each rule fires on the attack and stays quiet on the lookalike. A weekly job checks coverage against CISA KEV, EPSS and MISP. |
+| [GuardedSense](https://github.com/ElidioColonnaPXL/GuardedSense) | Machine learning for the blue team: phishing/spam filtering, network anomaly detection and more. Each model has a reproducible training script, ATT&CK mapping, a write-up on where it goes blind and a CI-checked performance sheet. |
+| [PentaSOC](https://github.com/ElidioColonnaPXL/PentaSOC) | Raspberry Pi blue-team homelab for SIEM, network monitoring, detection validation and incident-response practice. |
+| [IncidentDossier](https://github.com/ElidioColonnaPXL/IncidentDossier) | Evidence-led DFIR case studies with timelines, technical findings, IOCs, ATT&CK mapping and response recommendations. |
+| [DFIRdocker](https://github.com/ElidioColonnaPXL/DFIRdocker) | Offline-first Docker toolbox for DFIR built on Volatility 3, with The Sleuth Kit, YARA, TShark, oletools and Windows artefact parsers. |
+| [infosec-wiki](https://github.com/ElidioColonnaPXL/infosec-wiki) | Obsidian-compatible knowledge base covering SOC operations, DFIR, detection and network security. |
 
-## Skills
+## Current Focus
 
-| Area | Practical evidence |
-|---|---|
-| SIEM implementation and log analysis | [PentaSOC](https://github.com/ElidioColonnaPXL/PentaSOC) · [infosec-wiki](https://github.com/ElidioColonnaPXL/infosec-wiki) |
-| Detection engineering and rule development | [DetectionFoundry](https://github.com/ElidioColonnaPXL/DetectionFoundry) |
-| Network traffic monitoring and attack detection | [PentaSOC](https://github.com/ElidioColonnaPXL/PentaSOC) · [DetectionFoundry](https://github.com/ElidioColonnaPXL/DetectionFoundry) |
-| Incident investigation and timeline reconstruction | [IncidentDossier](https://github.com/ElidioColonnaPXL/IncidentDossier) |
-| Digital forensics and malware triage | [IncidentDossier](https://github.com/ElidioColonnaPXL/IncidentDossier) · [infosec-wiki](https://github.com/ElidioColonnaPXL/infosec-wiki) |
-| Security scripting and automation | [PentaSOC](https://github.com/ElidioColonnaPXL/PentaSOC) · [DetectionFoundry](https://github.com/ElidioColonnaPXL/DetectionFoundry) |
+- **SC-200**: Microsoft Sentinel, Defender XDR and KQL
+- **HTB COAE** (Certified Offensive AI Expert): learning how AI systems get attacked, to better defend them
+- Growing DetectionFoundry and GuardedSense with new detections and models
+- Publishing DFIR investigations and detection write-ups
 
 ## Certifications
 
@@ -33,40 +31,9 @@ Most of my work here focuses on blue-team security: homelabs, detection engineer
   <img alt="CompTIA A+" src="https://img.shields.io/badge/CompTIA-A%2B-C8202F?style=for-the-badge&logo=comptia&logoColor=white" />
 </p>
 
-## Technical Toolkit
+## Toolkit
 
-### SIEM and Log Analysis
-
-<p>
-  <img alt="Microsoft Sentinel" src="https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
-  <img alt="Splunk" src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white" />
-  <img alt="Elastic" src="https://img.shields.io/badge/Elastic-005571?style=for-the-badge&logo=elastic&logoColor=white" />
-</p>
-
-### Detection and Network Analysis
-
-<p>
-  <img alt="Sigma" src="https://img.shields.io/badge/Sigma-2E3440?style=for-the-badge" />
-  <img alt="YARA" src="https://img.shields.io/badge/YARA-8B0000?style=for-the-badge" />
-  <img alt="Wireshark" src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
-  <img alt="Suricata" src="https://img.shields.io/badge/Suricata-EF3B2D?style=for-the-badge" />
-  <img alt="Snort" src="https://img.shields.io/badge/Snort-F6A7AA?style=for-the-badge" />
-  <img alt="Zeek" src="https://img.shields.io/badge/Zeek-777BB4?style=for-the-badge" />
-</p>
-
-### Scripting and Engineering
-
-<p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" />
-  <img alt="Bash" src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</p>
-
-## Current Focus
-
-- Developing and documenting the PentaSOC homelab
-- Building and validating behaviour-based detections
-- Publishing structured DFIR investigation reports
-- Expanding Microsoft Sentinel, Defender XDR, and KQL skills toward SC-200
-
+**Detection & SIEM:** Sigma · YARA · Wazuh · Microsoft Sentinel (KQL) · Splunk (SPL) · Elastic<br>
+**Network:** Suricata · Zeek · Wireshark<br>
+**DFIR:** Volatility 3 · The Sleuth Kit · oletools<br>
+**Code:** Python · PowerShell · Bash · scikit-learn
