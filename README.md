@@ -20,9 +20,9 @@ There's also [DFIRdocker](https://github.com/ElidioColonnaPXL/DFIRdocker), my of
 ## Certifications
 
 <p>
-<img src="assets/cert-cdsa.webp" width="130" alt="Hack The Box Certified Defensive Security Analyst (CDSA)">
+<a href="https://academy.hackthebox.com/preview/certifications/htb-certified-defensive-security-analyst"><img src="assets/cert-cdsa.webp" width="130" alt="Hack The Box Certified Defensive Security Analyst (CDSA)"></a>
 &nbsp;&nbsp;
-<img src="assets/cert-aplus.webp" width="130" alt="CompTIA A+ certified">
+<a href="https://www.comptia.org/en-us/blog/what-is-comptia-a-certification/"><img src="assets/cert-aplus.webp" width="130" alt="CompTIA A+ certified"></a>
 </p>
 
 ## Toolkit
