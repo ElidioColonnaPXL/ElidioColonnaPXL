@@ -1,9 +1,8 @@
-<a href="https://theguardedkernel.be/about/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/map-dark.webp"><img src="assets/map-light.webp" width="100%" alt="Elidio Colonna and a map of his projects: PentaSOC, IncidentDossier, DetectionFoundry, GuardedSense and Infosec Wiki"></picture></a>
+# Hi, I'm Eli
 
-<p align="center">
-Cloud & Security student at PXL, Belgium. Incident analysis, detection engineering and threat research.<br>
-<b>Looking for a blue-team internship in 2027.</b>
-</p>
+IT student and blue-team researcher. I learn by building things and by investigating how attacks show up in real telemetry.
+My work covers detection engineering, DFIR, network analysis and ML for defenders. Every project ships with tests, write-ups and its blind spots documented.
+Write-ups live on [The Guarded Kernel](https://theguardedkernel.be). Feedback and collaboration are always welcome.
 
 ## Projects
 
